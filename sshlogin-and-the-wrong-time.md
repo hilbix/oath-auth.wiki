@@ -1,3 +1,5 @@
+> See also issue #2
+
 # What to do when the time is off
 
 Usually your systems you want to login should be synchronized with NTP, right?
