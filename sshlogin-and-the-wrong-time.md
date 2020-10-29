@@ -1,4 +1,4 @@
-> See also issue #2
+> See also issue [#2](../issues/#2)
 
 # What to do when the time is off
 
